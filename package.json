@@ -1,0 +1,13 @@
+{
+  "name": "automation-howto-snippets",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Runnable, tested code from the How-to posts on nguyenhaiminh.com (n8n, Make, Node.js, Next.js, MQL5 tooling).",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test && npm run test:py",
+    "test:js": "node --test",
+    "test:py": "python -m unittest discover -s snippets/batch-compile-mql5-files-and-read-metaeditor-utf-16-logs -p \"test_*.py\""
+  }
+}
